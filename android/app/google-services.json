@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1002607465842",
+    "project_id": "emsi-notify",
+    "storage_bucket": "emsi-notify.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002607465842:android:383d54036857ae658439eb",
+        "android_client_info": {
+          "package_name": "com.emsi.notify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1002607465842-lthpldjhf098co9h1mf0tgvr7pfdvf2n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoQFRLGmE-JqRNvI-Fgjqgec7JVRoj_zI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1002607465842-lthpldjhf098co9h1mf0tgvr7pfdvf2n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

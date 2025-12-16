@@ -1,0 +1,109 @@
+############################
+# OS / Misc
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.tmp
+*.bak
+*.class
+
+############################
+# IDEs & Editors
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.atom/
+
+############################
+# Dart / Flutter
+############################
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Flutter build outputs (ALL platforms)
+build/
+**/build/
+
+# Dart build artifacts
+.dart_tool/flutter_build/
+.dart_tool/flutter_build/**
+
+############################
+# Generated binaries (prevent GitHub warnings)
+############################
+*.apk
+*.aab
+*.ipa
+*.dll
+*.dill
+*.zip
+*.symbols
+*.map.json
+
+############################
+# Android
+############################
+android/.gradle/
+android/local.properties
+android/key.properties
+
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/app/outputs/
+android/app/intermediates/
+
+############################
+# iOS
+############################
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/.last_build_id
+
+ios/Pods/
+ios/.symlinks/
+ios/DerivedData/
+ios/Runner.xcworkspace
+ios/Runner.xcworkspace/xcshareddata/
+
+############################
+# macOS
+############################
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+############################
+# Windows
+############################
+windows/flutter/ephemeral/
+
+############################
+# Linux
+############################
+linux/flutter/ephemeral/
+
+############################
+# FVM
+############################
+.fvm/
+
+############################
+# Firebase
+############################
+firebase-debug.log
+.firebaserc
+
+############################
+# CI / Coverage
+############################
+coverage/
