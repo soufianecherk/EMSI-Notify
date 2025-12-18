@@ -1,30 +1,30 @@
-# emsi_notify
+# EMSI_notify
 
-A Flutter mobile application for centralized and real-time academic schedule management at EMSI.
+Une application mobile Flutter pour la gestion centralisée et en temps réel des emplois du temps académiques à l’EMSI.
 
 ## Getting Started
 
-EMSI Notify is a Flutter application designed to help students easily access their weekly schedule and stay informed about last-minute academic changes such as professor absences or online classes.
+EMSI Notify est une application développée avec Flutter qui permet aux étudiants de consulter facilement leur emploi du temps hebdomadaire et d’être informés des changements de dernière minute tels que les absences des professeurs ou les cours en distanciel.
 
-The application replaces static Excel/PDF schedules and scattered email notifications with a dynamic, cloud-based solution powered by Firebase.
+L’application remplace les emplois du temps statiques (Excel / PDF) et les notifications dispersées par email par une solution moderne, dynamique et connectée au cloud grâce à Firebase.
 
-## Features
+## Fonctionnalités
 
-- Secure authentication using Email/Password or Google Sign-In
-- Student group selection (e.g. IIR12)
-- Weekly timetable display
-- Visual status indicators for courses:
-  - Blue: Normal course
-  - Yellow: Professor absent
-  - Grey: Online course
-- Real-time data synchronization using Cloud Firestore
-- Modern dark mode UI based on Material Design 3
+- Authentification sécurisée par Email / Mot de passe ou Google Sign-In
+- Sélection et sauvegarde du groupe étudiant (ex : IIR12)
+- Affichage dynamique du planning hebdomadaire
+- Indicateurs visuels des statuts des cours :
+  - Bleu : Cours normal
+  - Jaune : Professeur absent
+  - Gris : Cours en distanciel
+- Synchronisation des données en temps réel via Cloud Firestore
+- Interface moderne en mode sombre basée sur Material Design 3
 
 ## Architecture
 
-This project follows the BLoC (Business Logic Component) architecture to ensure a clean separation between UI, business logic, and data layers.
+Ce projet suit l’architecture BLoC (Business Logic Component) afin d’assurer une séparation claire entre l’interface utilisateur, la logique métier et la couche de données.
 
-## Technologies Used
+## Technologies utilisées
 
 - Flutter & Dart
 - Firebase Authentication
@@ -33,15 +33,29 @@ This project follows the BLoC (Business Logic Component) architecture to ensure 
 - Google Sign-In
 - Material Design 3
 
-## Resources
+## 🚧 Améliorations futures
 
-A few resources to get you started with Flutter and the tools used in this project:
+- 🔔 Notifications push en temps réel
+- 📶 Mode hors ligne (cache local)
+- 👨‍🏫 Interface administrateur / délégué
+- 📊 Statistiques et historique
 
-- [Flutter Documentation](https://docs.flutter.dev/)
-- [Firebase for Flutter](https://firebase.google.com/docs/flutter/setup)
-- [BLoC Library](https://bloclibrary.dev/)
-- [Material Design 3](https://m3.material.io/)
-- [Pub.dev – Dart Packages](https://pub.dev/)
+## 👨‍💻 Auteurs
+
+- Soufiane Cherkaoui  
+- Loubna Sghir  
+
+🎓 EMSI – 5ᵉ année Ingénierie Informatique & Réseaux  
+📅 Année universitaire 2025–2026  
+
+**Encadrant :** Pr. Anass Deroussi
+
+## 📚 Ressources
+
+- Flutter → https://docs.flutter.dev  
+- Firebase → https://firebase.google.com/docs/flutter  
+- BLoC → https://bloclibrary.dev  
+- Material Design 3 → https://m3.material.io  
 
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
